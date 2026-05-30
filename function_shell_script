@@ -1,0 +1,15 @@
+#!/bin/bash
+# this is function shell script
+
+# Function definition
+
+check_disk() {
+
+
+	df -h
+
+}
+
+# Function call
+
+check_disk

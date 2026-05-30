@@ -1,0 +1,9 @@
+#!/bin/bash
+
+#this is package installer script
+
+sudo apt update
+
+sudo apt install nginx -y
+
+echo " nginx installed "

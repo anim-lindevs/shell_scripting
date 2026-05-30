@@ -1,0 +1,13 @@
+#!/bin/bash
+
+# this is 2nd conditonal script
+
+read -p "Enter your name:" name
+if [[ $name == "anim" ]]
+then
+	echo "You entered $name"
+else
+	echo "You entred wrong $name"
+
+fi
+

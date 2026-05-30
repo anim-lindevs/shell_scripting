@@ -1,0 +1,6 @@
+#!bin/bash
+#Docker check script
+
+echo "------------------------Check Docker starting-------------------------"
+
+docker ps

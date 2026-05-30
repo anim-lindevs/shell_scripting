@@ -1,0 +1,9 @@
+#!/bin/bash
+
+#This is basic shell script 
+
+
+read -p "Enter your username:" username
+
+echo "You entered $username"
+

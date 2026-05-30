@@ -1,0 +1,24 @@
+#!/bin/bash
+#CPU,RAM,DISK usage check 
+
+
+
+echo "---------SERVER HEALTH------------"
+
+
+
+echo "CPU Load:"
+
+uptime
+
+
+
+echo "Memory usage:"
+
+free -h
+
+
+
+echo "Disk usage:"
+
+df -h

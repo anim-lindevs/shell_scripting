@@ -1,0 +1,8 @@
+#!/bin/bash
+
+#This is useradd shell script
+
+sudo useradd -m $username
+
+echo "Create new user"
+

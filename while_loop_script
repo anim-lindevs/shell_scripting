@@ -1,0 +1,10 @@
+#!/bin/bash
+#this is while loop script
+
+count=1
+while [[ $count -le 5 ]];
+do
+	echo " devops learning $count "
+	count=$((count+1))
+done
+

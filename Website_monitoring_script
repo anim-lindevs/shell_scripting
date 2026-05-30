@@ -1,0 +1,14 @@
+#!bin/bash
+
+#website monitoring sript
+
+site="https://google.com"
+
+if curl -s $site > /dev/null
+then
+echo "Website is UP"
+
+else
+echo "Website is DOWN"
+
+fi

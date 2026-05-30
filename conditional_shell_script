@@ -1,0 +1,13 @@
+#!/bin/bash
+
+#This is Conditional shell script. If, Else condition
+
+read -p "Enter your age:" age
+
+if [[ $age -eq 18 ]]
+then
+	echo " You are Adult"
+else
+	echo " You are Child"
+fi
+

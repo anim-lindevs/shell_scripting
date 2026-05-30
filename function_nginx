@@ -1,0 +1,18 @@
+#!/bin/bash
+
+# Function definition
+
+check_service() {
+
+
+	systemctl status nginx
+
+}
+
+
+echo " cheacking nginx service "
+
+# Function call
+
+check_service
+
